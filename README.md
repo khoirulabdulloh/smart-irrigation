@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/SkillsHUB-Electronics/smart-irrigation/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/SkillsHUB-Electronics/smart-irrigation/ci.yml?style=flat-square&label=CI"></a>
+  <a href="https://github.com/khoirulabdulloh/smart-irrigation/actions/workflows/ci.yml"><img alt="CI status" src="https://img.shields.io/github/actions/workflow/status/khoirulabdulloh/smart-irrigation/ci.yml?style=flat-square&label=CI"></a>
   <img alt="Runs on Raspberry Pi 5" src="https://img.shields.io/badge/runs%20on-Raspberry%20Pi%205-0b7a2c?style=flat-square&logo=raspberrypi&logoColor=white">
   <img alt="Written in Python" src="https://img.shields.io/badge/written%20in-Python%203-13923a?style=flat-square&logo=python&logoColor=white">
   <img alt="Status: prototype" src="https://img.shields.io/badge/status-prototype-d97706?style=flat-square">
@@ -127,7 +127,7 @@ The full part list, with cables and small parts, is in [docs/BOM.md](docs/BOM.md
 **On any computer, without hardware** (Python 3.11 or newer, no extra packages):
 
 ```bash
-git clone https://github.com/SkillsHUB-Electronics/smart-irrigation
+git clone https://github.com/khoirulabdulloh/smart-irrigation
 cd smart-irrigation
 python app.py --sim          # then open http://localhost:8000
 python -m unittest
